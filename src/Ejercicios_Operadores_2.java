@@ -139,5 +139,7 @@ public class Ejercicios_Operadores_2 {
          * System.out.println((suma >= (mul - suma)) && ((mul * 4) >= (suma + mul)));
          */
 
+        opcion.close();
+
     }
 }
