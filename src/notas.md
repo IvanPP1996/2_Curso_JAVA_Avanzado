@@ -1,0 +1,23 @@
+# Strings
+
+## Formateo de texto
+
+```
+String nombre = "Carlos";
+int edad = 34;
+
+System.out.println(String.format("Soy %s y tengo %d años.", nombre, edad));
+```
+
+### **Tabla de formateo**
+
+| Especificador |            Tipo de dato            | Ejemplo                                                                                                 |
+| :-----------: | :--------------------------------: | :------------------------------------------------------------------------------------------------------ |
+|      %s       | String (o cualquier objeto) Texto. | Convierte cualquier objeto llamando a su método .toString(). "Hola %s" → "Hola Ana"                     |
+|      %d       |       byte, short, int, long       | Números enteros (decimales). "Edad: %d" → "Edad: 25"                                                    |
+|      %f       |           float, double            | Números decimales (punto flotante). Por defecto muestra 6 decimales. "Precio: %f" → "Precio: 19.990000" |
+|      %c       |                char                | Un solo carácter. "Inicial: %c" → "Inicial: A"                                                          |
+|      %b       |              boolean               | Valor lógico (true o false)."Activo: %b" → "Activo: true"                                               |
+|      %e       |           float, double            | Notación científica. "%e" → "1.500000e+03"                                                              |
+|      %n       |             (Ninguno)              | Salto de línea independiente del sistema operativo (mejor que \n).                                      |
+|      %%       |             (Ninguno)              | Imprime el símbolo literal de porcentaje (%).                                                           |
