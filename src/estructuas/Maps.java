@@ -12,6 +12,7 @@ public class Maps {
 
         // Tamaño
         System.out.println(nombres.size());
+        System.out.println(numeros.size());
 
         // Añadir elementos
         nombres.put("Correo", "JavierPP@gmail.com");

@@ -12,6 +12,7 @@ public class Sets {
 
         // Tamaño
         System.out.println(nombres.size());
+        System.out.println(numeros.size());
 
         // Añadir elementos
         nombres.add("Doce");
@@ -58,7 +59,6 @@ public class Sets {
         nombres.addAll(paises);
         nombres.retainAll(paises);
         System.out.println(nombres);
-        
 
     }
 

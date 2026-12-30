@@ -13,6 +13,7 @@ public class Listas {
 
         // Tamaño de la Lista
         System.out.println(nombre.size());
+        System.out.println(numero.size());
 
         // Añadir elementos
         nombre.add("Doce");
