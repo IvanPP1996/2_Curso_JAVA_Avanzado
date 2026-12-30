@@ -21,3 +21,19 @@ System.out.println(String.format("Soy %s y tengo %d años.", nombre, edad));
 |      %e       |           float, double            | Notación científica. "%e" → "1.500000e+03"                                                              |
 |      %n       |             (Ninguno)              | Salto de línea independiente del sistema operativo (mejor que \n).                                      |
 |      %%       |             (Ninguno)              | Imprime el símbolo literal de porcentaje (%).                                                           |
+
+## Arrays (Arreglos)
+
+Son de un mismo tipo fijo y tienen un tamaño determinado, se crean con tipos de datos primitivos (int, double, float, etc..).
+
+## ArraysList (Listas)
+
+Son estructuras tambien de un mismo tipo pero no es necesario determinar su longitud y permite hacer diferentes operaciones, se crean con tipos de datos conocidos como objetos.
+
+## Sets
+
+Almacenan datos unicos es decir no permite duplicados de datos y guarda los datos de manera desordenada pero puedo acceder de manera más rápida
+
+## Maps
+
+Estructura de datos que alamcena conjunto de pares con clave y valor (clave: valor) y se guardan sus valores en orden alfabetico
